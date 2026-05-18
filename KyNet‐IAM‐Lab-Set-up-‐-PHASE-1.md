@@ -20,7 +20,13 @@ Setup
 * Download ISO file for appropriate operating system - WINDOWS, LINUX , ETC
 * Create VM - Set up storage, ram and network settings
 * Finish and Deploy
+* After each setup or change take a snapshot to revert back to
 * Repeat for each VM
 
-<img width="500" height="600" alt="VM sanp ms01" src="https://github.com/user-attachments/assets/d4ae0ec9-4cc1-40ac-876a-ec0cfa06be23" />
+Starting out
+<img width="300" height="400" alt="VM sanp ms01" src="https://github.com/user-attachments/assets/d4ae0ec9-4cc1-40ac-876a-ec0cfa06be23" />
+
+All VMS made - Screenshot taken after Keycloak setup
+<img width="300" height="400" alt="VM snapshot" src="https://github.com/user-attachments/assets/704c5feb-708c-4b5d-a0d8-169bb73d24c1" />
+
 
