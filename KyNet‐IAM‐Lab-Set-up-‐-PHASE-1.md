@@ -22,5 +22,5 @@ Setup
 * Finish and Deploy
 * Repeat for each VM
 
-<img width="1043" height="1195" alt="VM sanp ms01" src="https://github.com/user-attachments/assets/d4ae0ec9-4cc1-40ac-876a-ec0cfa06be23" />
+<img width="500" height="600" alt="VM sanp ms01" src="https://github.com/user-attachments/assets/d4ae0ec9-4cc1-40ac-876a-ec0cfa06be23" />
 
