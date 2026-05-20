@@ -8,6 +8,9 @@ for a fictional company, KyNet.
 - **Phase 2** — Hybrid identity with Microsoft Entra ID (in progress)
 
 ## Pages
-- [[KyNet-IAM-Lab Scope]]
-- [[KyNet-IAM-Lab Set up - PHASE 1]]
-- [[KyNet-IAM-Lab Active Directory PHASE 2]]
+- [[KyNet IAM Lab Scope]]
+- [[Phase 1 ‐ Lab Set Up]]
+- [[Phase 2 ‐ Active Directory]]
+- [[Phase 3 ‐ KEYCLOAK SSO & MFA]]
+- [[Phase 4 ‐ Wazuh SIEM]]
+- [[Phase 5 ‐ Microsoft Entra ID]]
