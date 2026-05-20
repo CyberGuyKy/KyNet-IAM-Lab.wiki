@@ -9,4 +9,4 @@ After the foundation was set, I wanted to link this environment with other appli
 The next tool to set up is Wazuh.  Wazuh is a free, open-source SIEM (Security Information & Event Management).  While using SIEMs may not be a duty performed by IAM analysts in every organization, I found it to be a valuable tool to monitor activity within the Active Directory server.  The SIEM can be configured to detect different types of activity and alert users via the Wazuh dashboard.  Some relevant alerts that I tested include multiple failed logins, account lockout, privilege escalation and file modifications.  This alerts admins to any unwanted or unsecure behavior within their system. 
 After those tools, I thought it wise to shift this ‘on-prem’ setup to the cloud.  I would use Azure Entra ID.  This feels like a real-world scenario that several companies have gone through or will go through.  The cloud is taking over!
 
-
+End
