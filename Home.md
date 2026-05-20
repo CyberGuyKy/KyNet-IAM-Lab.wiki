@@ -3,9 +3,20 @@
 A home lab simulating enterprise Identity and Access Management (IAM) 
 for a fictional company, KyNet.
 
-## Phases
-- **Phase 1** — On-premises Active Directory (complete)
-- **Phase 2** — Hybrid identity with Microsoft Entra ID (in progress)
+# Goals
+**Deploy VMs**
+
+**Create Active Directory Envrinoment**
+
+**Practice AD Skills**
+
+**Deploy Keycloak for SSO, MFA, Federation**
+
+**Deploy Wazuh SIEM for monitoring**
+
+**Create Azure and Entra ID accounts**
+
+**Merge AD to Entra ID for Hybrid Identity Management**
 
 ## Pages
 - [[KyNet IAM Lab Scope]]
