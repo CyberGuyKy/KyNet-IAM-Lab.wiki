@@ -1,4 +1,4 @@
-Start
+
 
 One of the main objectives of this lab was to get some hands-on time with the Active Directory envrinonment.  It is a fundamental pillar of an IAM workflow in many enterprise organizations.  I wanted to get familiar with the GUI as well as PowerShell commands to simplify and automate processes.  In doing this I would also understand why structures are set up they way they are to facilitate things like RBAC, least privilege, policies, and user lifecycles.
 
