@@ -1,4 +1,4 @@
-Start 
+## Start 
 
 I built four VMs, each with a specific job:
 
@@ -15,7 +15,7 @@ The Linux machine in the mix. This one ended up doing double duty. It would be r
 The end-user machine. This is where I logged in as different employees to test whether the permissions and policies I configured actually worked from the user's perspective.
 
 
-Setup 
+## Setup 
 * Download and Install Oracle VirtualBox application
 * Download ISO file for appropriate operating system - WINDOWS, LINUX , ETC
 * Create VM - Set up storage, ram and network settings
